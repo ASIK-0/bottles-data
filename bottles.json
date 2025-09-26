@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "size": "500ml",
+    "price": 20,
+    "material": "Plastic",
+    "weight": "25g",
+    "usableFor": "7 days",
+    "suitableFor": "Cold water only",
+    "image": "https://example.com/aquafina.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "size": "1L",
+    "price": 35,
+    "material": "Plastic",
+    "weight": "40g",
+    "usableFor": "10 days",
+    "suitableFor": "Cold water only",
+    "image": "https://example.com/kinley.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Fiji",
+    "size": "500ml",
+    "price": 120,
+    "material": "Plastic",
+    "weight": "30g",
+    "usableFor": "15 days",
+    "suitableFor": "Cold water only",
+    "image": "https://example.com/fiji.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Evian",
+    "size": "750ml",
+    "price": 200,
+    "material": "Glass",
+    "weight": "300g",
+    "usableFor": "1 year",
+    "suitableFor": "Hot & Cold water",
+    "image": "https://example.com/evian.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Bisleri",
+    "size": "2L",
+    "price": 55,
+    "material": "Plastic",
+    "weight": "60g",
+    "usableFor": "20 days",
+    "suitableFor": "Cold water only",
+    "image": "https://example.com/bisleri.jpg"
+  }
+]
